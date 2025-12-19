@@ -38,7 +38,7 @@ const CreateTrip = () => {
     try {
       console.log("Sending data:", formData);
 
-      const response = await fetch("http://localhost:5000/api/trips/create", {
+      const response = await fetch("https://travel-planner-server-jkeo.onrender.com/api/trips/create", {
         method: "POST",
         headers: {
           "Content-Type": "application/json",

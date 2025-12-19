@@ -22,7 +22,7 @@ const AllTrip = () => {
         return;
       }
       
-      const res = await axios.get("http://localhost:5000/api/trips", {
+      const res = await axios.get("https://travel-planner-server-jkeo.onrender.com/api/trips", {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -42,7 +42,7 @@ const AllTrip = () => {
     if (!window.confirm("Delete this trip?")) return;
     try {
       const token = localStorage.getItem('token');
-      await axios.delete(`http://localhost:5000/api/trips/${id}`, {
+      await axios.delete(`https://travel-planner-server-jkeo.onrender.com/api/trips/${id}`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -57,7 +57,7 @@ const AllTrip = () => {
     try {
       const token = localStorage.getItem('token');
       await axios.put(
-        `http://localhost:5000/api/trips/${editTrip._id}`,
+        `https://travel-planner-server-jkeo.onrender.com/api/trips/${editTrip._id}`,
         editTrip,
         {
           headers: {

@@ -20,7 +20,7 @@ export default function TripDashboard() {
   const fetchActivities = async () => {
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/activities/${id}`, {
+      const response = await fetch(`https://travel-planner-server-jkeo.onrender.com/api/activities/${id}`, {
         headers: {
           'Authorization': `Bearer ${token}`
         }
@@ -50,7 +50,7 @@ export default function TripDashboard() {
 
     try {
       const token = localStorage.getItem('token');
-      const response = await fetch(`http://localhost:5000/api/activities/${id}`, {
+      const response = await fetch(`https://travel-planner-server-jkeo.onrender.com/api/activities/${id}`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
@@ -78,7 +78,7 @@ export default function TripDashboard() {
     
     try {
       const token = localStorage.getItem('token');
-      await fetch(`http://localhost:5000/api/activities/${activityToUpdate._id}`, {
+      await fetch(`https://travel-planner-server-jkeo.onrender.com/api/activities/${activityToUpdate._id}`, {
         method: 'PUT',
         headers: {
           'Content-Type': 'application/json',

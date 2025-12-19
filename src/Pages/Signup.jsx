@@ -30,7 +30,7 @@ const Signup = () => {
 
     try {
       const res = await axios.post(
-        "http://localhost:5000/api/auth/signup",
+        "https://travel-planner-server-jkeo.onrender.com/api/auth/signup",
         {
           username: form.username,
           email: form.email,
