@@ -1,0 +1,60 @@
+
+  .cont{
+  display: flex;
+  flex-direction: row;
+
+  }
+  .login-conti{
+    display: flex;
+    padding-left: 30px;
+    justify-content:center;
+    align-items: center;
+    flex-direction: column;
+    height: 400px;
+    width: 400px;
+    gap:20px;
+    margin-top: 200px;
+    margin-left: 200px;
+   border-radius: 20%;
+    transition: 1s;
+ background-color: rgb(237, 244, 244);
+  }
+  .login-conti input{
+    height: 40px;
+    width: 300px;
+    border:1px solid black;
+    font-family: monospace;
+    border-radius: 10px;
+    
+    font-size: 15px;
+    background-color: white;
+    color:black;
+  }
+  .login-conti h3{
+    font-size: 40px;
+    font-family: monospace;
+  }
+  .l-but{
+    height: 40px;
+    width: 200px;
+    border:2px solid black;
+    font-family: monospace;
+    border-radius: 10px;
+    font-size: 20px;
+    background-color:white;
+    transition: 0s;
+  }
+.l-but:hover{
+   
+   
+    background-color: rgb(30, 132, 210);
+    color:white;
+
+}
+  .l-img{
+    
+      margin-top: 0px;
+    margin-left: 200px;
+  }
+ 
+  

@@ -1,0 +1,127 @@
+
+
+.head-cont{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    height: 65px;
+    border-bottom-left-radius: 30px;
+    border-bottom-right-radius: 30px;
+    font-family: monospace;
+    font-size: 20px;
+    color: black;
+    top: 0;
+    left: 0;
+    margin: 0;
+    padding: 0;
+    position: fixed;
+    width: 100%;
+    background-color: white;
+    box-shadow: 0 0 60px wheat;
+    border: 1px solid black;
+    z-index: 1;
+   
+}
+.head-items{
+    display: flex;
+    flex-direction: row;
+    gap:25px;
+}
+.logo{
+    display: flex;
+    align-items: center;
+    flex-direction: row;
+}
+.logo-img{
+    height: 60px;
+    width: 60px;
+}
+.h{
+    transition: 1s;
+   
+}
+.h:hover{
+    transform: scale(1.1);
+    color:yellow;
+}
+.c{
+ transition: 1s;
+}
+.c:hover{
+transform: scale(1.1);
+    color:yellow;
+}
+.v{
+ transition: 1s;
+}
+.v:hover{
+transform: scale(1.1);
+    color:yellow;
+}
+.head-items .l{
+ transition: 1s;
+}
+.head-items .l:hover{
+transform: scale(1.1);
+    color:yellow;
+}
+
+/* User Profile Styles */
+.user-profile {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    position: relative;
+}
+
+.profile-avatar {
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background: #2563eb;
+    color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 16px;
+}
+
+.profile-name {
+    font-size: 16px;
+    font-weight: 500;
+}
+
+.user-profile:hover {
+    transform: scale(1.05);
+}
+
+.profile-dropdown {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    background: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+    padding: 15px;
+    min-width: 200px;
+    z-index: 1000;
+    margin-top: 5px;
+}
+
+.dropdown-item {
+    padding: 8px 0;
+    font-size: 14px;
+    border-bottom: 1px solid #f0f0f0;
+}
+
+.dropdown-item:last-child {
+    border-bottom: none;
+}
+
+.dropdown-item strong {
+    color: #333;
+}

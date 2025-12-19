@@ -1,0 +1,85 @@
+.trip-bg {
+  min-height: 100vh;
+  background-image: url('https://img.freepik.com/free-vector/flat-background-world-tourism-day-celebration_23-2150677247.jpg?semt=ais_hybrid&w=740&q=80');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 40px 20px;
+}
+
+.page-title {
+  text-align: center;
+  color: #080808;
+  font-size: 32px;
+  margin-top: 30px;
+  margin-bottom: 30px;
+}
+
+.trip-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr); 
+  max-width: 1000px; 
+  margin: auto;
+}
+
+.trip-card {
+  background: rgba(249, 249, 246, 0.4) !important;
+  border-radius: 18px;
+  padding: 22px; 
+  box-shadow: 0 12px 35px rgba(0, 0, 0, 0.35);
+  display: flex;
+  flex-direction: column;
+}
+
+
+.trip-card label {
+  
+  color: #090909;
+  font-weight: 600;
+  margin-bottom: 8px;
+}
+
+.trip-card input,
+.trip-card select,
+.trip-card textarea {
+  border: none;
+  outline: none;
+  background: rgba(251, 249, 250, 0.85);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 14px;
+  
+}
+
+.trip-card textarea {
+  resize: none;
+  height: 80px;
+}
+
+.trip-card.wide {
+  grid-column: span 2;
+}
+
+.create-btn {
+  display: block;
+  margin: 35px auto 0;
+  padding: 14px 40px;
+  border-radius: 30px;
+  border: none;
+  background: #ff7a4d;
+  color: #fff;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.create-btn:hover {
+  background: #ff5c2b;
+}
+
+/* Mobile */
+@media (max-width: 600px) {
+  .trip-card.wide {
+    grid-column: span 1;
+  }
+}

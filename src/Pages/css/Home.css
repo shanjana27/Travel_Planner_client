@@ -1,0 +1,77 @@
+.home-cont{
+    background-image: url('./home-img.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+   
+    align-items: start;
+    width: 100vw;
+    
+   
+}
+
+
+.container{
+   position: relative;
+   left:900px;
+   top: 50px;
+   width: 600px;
+   height: 400px;
+   
+    display: flex;
+    justify-content: center;
+
+     flex-direction: column;
+     gap:40px;
+
+
+}
+.title{
+   
+    display: flex;
+font-size: 55px;
+margin-top: 20px;
+font-family: monospace;
+color: black;
+font-weight: 300;
+  
+
+
+}
+.cv{
+     display:flex;
+     flex-direction: row;
+     justify-content: center;
+     align-items: center;
+     gap:30px;
+     font-family: monospace;
+     
+}
+.create{
+     
+     font-size: 20px;
+     border-radius: 50px;
+     background-color: rgb(244, 245, 247,0.7);
+     box-shadow: 0 6px 50px rgb(233, 240, 241);
+     transition: 2s;
+}
+.view{
+ 
+     font-size: 20px;
+     border-radius: 50px;
+     box-shadow: 0 6px 50px rgb(233, 240, 241);
+     background-color:  rgb(244, 245, 247,0.7);
+     transition: 2s;
+}
+.create:hover{
+transform: scale(1.2);
+background-color: rgb(255, 132, 0);
+}
+.view:hover{
+    transform: scale(1.2);
+background-color: rgb(255, 132, 0);
+}
